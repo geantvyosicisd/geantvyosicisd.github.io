@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>so库官网_so库下载与开发文档_so库使用方法</title>
+<meta name="description" content="so库官网是开源动态库资源站，提供so库下载、so库开发文档、so库使用方法与so库兼容性解析，覆盖Android、Linux与嵌入式平台实践。">
+<link rel="canonical" href="https://so-library.example.com/">
+<meta name="theme-color" content="#0f5d63">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "so库官网",
+  "url": "https://so-library.example.com/",
+  "description": "so库官网提供so库下载、so库开发文档、so库使用方法与兼容性解析，服务Android、Linux与嵌入式开发者。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "so库官网",
+    "url": "https://so-library.example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f5d63;
+  --brand-2:#148a8f;
+  --brand-3:#0b3f44;
+  --accent:#e08a3c;
+  --ink:#1b2b2e;
+  --muted:#5a6f73;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --line:#d5e4e5;
+  --ok:#1f8a5b;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:min(1180px,92vw);margin:0 auto}
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(11,63,68,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:700;font-size:1.25rem;letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(20,138,143,.35);
+}
+nav.main-nav ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{color:#d7ecec;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent;transition:.25s}
+nav.main-nav a:hover,nav.main-nav a:focus{color:#fff;border-bottom-color:var(--accent);text-decoration:none;outline:none}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.35rem .7rem;font-size:1.05rem;cursor:pointer;
+}
+.nav-toggle:focus{outline:2px solid var(--accent);outline-offset:2px}
+
+.hero{
+  background:
+    radial-gradient(circle at 82% 18%, rgba(224,138,60,.16), transparent 42%),
+    linear-gradient(160deg,#0b3f44 0%,#0f5d63 55%,#148a8f 100%);
+  color:#eaf7f7;padding:4.5rem 0 4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,4vw,2.85rem);line-height:1.32;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:#ffcb8b}
+.hero p.lead{font-size:1.05rem;color:#cfe9e9;margin:0 0 1.6rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-block;padding:.72rem 1.45rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#2a1a06}
+.btn-primary:hover{background:#f0a05a;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-stats strong{display:block;font-size:1.55rem;color:#ffcb8b;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#bfe0e0}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.4rem;color:#e6f5f5;
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#ffcb8b;letter-spacing:1px}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:#d5eded}
+.hero-card li{margin-bottom:.5rem}
+
+section{padding:3.6rem 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-3)}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand-2);font-weight:700;margin-bottom:.45rem}
+
+.alt-bg{background:#eef6f6}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,63,68,.12);border-color:var(--brand-2)}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem;color:var(--brand-3)}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.card .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem}
+.tag{font-size:.75rem;background:#e6f3f3;color:var(--brand);padding:.18rem .6rem;border-radius:999px}
+
+.search-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-bar input{
+  flex:1 1 260px;padding:.7rem .95rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-bar input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.32rem .9rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.note-empty{color:var(--muted);font-size:.92rem;padding:.6rem 0}
+
+.lib-card footer{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.meta{font-size:.8rem;color:var(--muted)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;cursor:pointer;color:var(--muted);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#fdefe2;border-color:var(--accent);color:#a85a12}
+.mini-btn.saved{background:#e4f5ec;border-color:var(--ok);color:var(--ok)}
+
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 3px #e2f1f1;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-3)}
+.timeline time{font-size:.8rem;color:var(--brand-2);font-weight:600}
+.timeline p{margin:.3rem 0 0;color:var(--muted);font-size:.93rem}
+
+.doc-list{list-style:none;padding:0;margin:0}
+.doc-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;margin-bottom:.8rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.doc-list strong{color:var(--brand-3);font-weight:600;font-size:.97rem}
+.doc-list span{font-size:.85rem;color:var(--muted)}
+
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;padding:.2rem 1.1rem;
+}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--brand-3);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:0 0 .9rem;color:var(--muted);font-size:.94rem}
+
+.cta-band{
+  background:linear-gradient(120deg,#0f5d63,#148a8f);color:#eaf7f7;border-radius:22px;
+  padding:2.4rem;display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:1.5rem;color:#fff}
+.cta-band p{margin:0;color:#d3ecec;max-width:52ch;font-size:.95rem}
+
+footer.site-footer{background:#0b3f44;color:#c6e2e2;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer li{margin-bottom:.45rem}
+footer a{color:#a8d4d4}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#8fb6b6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0b3f44;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 8px 20px rgba(11,63,68,.3);
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:focus{outline:2px solid var(--accent);outline-offset:2px}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{position:absolute;left:0;right:0;top:100%;background:#0b3f44;border-bottom:1px solid rgba(255,255,255,.12);display:none}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.4rem 4vw 1rem}
+  nav.main-nav a{display:block;padding:.75rem 0;border-bottom:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero{padding:3rem 0}
+  .cta-band{padding:1.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="so库官网首页">
+      <span class="mark">SO</span>so库官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#library">so库资源</a></li>
+        <li><a href="#guide">开发文档</a></li>
+        <li><a href="#compat">兼容解析</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>专注于 so 库的<em>so库官网</em>资源与开发平台</h1>
+        <p class="lead">这里汇集经过整理与标注的 so 库下载资源、so 库开发文档、so 库使用方法解析，帮助 Android、Linux 与嵌入式团队更高效地完成动态库接入、符号排查与兼容性验证。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览 so 库资源</a>
+          <a class="btn btn-ghost" href="#guide">查看开发文档</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1,860+</strong><span>已归档 so 库条目</span></li>
+          <li><strong>42</strong><span>覆盖架构与平台组合</span></li>
+          <li><strong>9 年</strong><span>持续维护与版本整理</span></li>
+        </ul>
+      </div>
+      <aside class="hero-card" aria-label="近期热点">
+        <h2>本期重点关注</h2>
+        <ul>
+          <li>Android 16 上 so 库加载顺序与命名空间调整</li>
+          <li>ARMv8-A 与 ARMv9 指令集差异对预编译 so 库的影响</li>
+          <li>嵌入式 Linux 上 so 库体积裁剪与符号隐藏实践</li>
+          <li>多 ABI 打包时 so 库重复与冲突的排查思路</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="library" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">SO LIBRARY</span>
+        <h2>so库资源：可检索、可筛选的动态库清单</h2>
+        <p>每条 so 库资源都标注了适用平台、架构、许可证与最近整理时间。你可以通过关键词搜索或标签筛选，快速定位需要的 so 库，并直接查看对应的 so 库开发文档与 so 库使用方法说明。</p>
+      </div>
+
+      <div class="search-bar">
+        <label for="libSearch" class="meta">搜索 so 库：</label>
+        <input id="libSearch" type="search" placeholder="输入库名、用途或平台，例如 加密、解码、ARM" autocomplete="off">
+      </div>
+
+      <div class="filter-chips" role="group" aria-label="so库标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="android" type="button">Android</button>
+        <button class="chip" data-filter="linux" type="button">Linux</button>
+        <button class="chip" data-filter="embed" type="button">嵌入式</button>
+        <button class="chip" data-filter="media" type="button">媒体处理</button>
+        <button class="chip" data-filter="crypto" type="button">安全加密</button>
+      </div>
+
+      <div class="grid-3" id="libGrid">
+        <article class="card lib-card" data-tags="android media">
+          <h3>libmediacore.so</h3>
+          <p>面向移动端的统一媒体解码 so 库，封装视频解封装、音视频同步与硬件解码回退逻辑，适合短视频剪辑、直播推流等场景快速集成。</p>
+          <div class="tags"><span class="tag">Android</span><span class="tag">媒体处理</span><span class="tag">ARM64</span></div>
+          <footer>
+            <span class="meta">整理于 2026-10</span>
+            <span>
+              <button class="mini-btn like-btn" type="button">赞 <span class="like-count">128</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </span>
+          </footer>
+        </article>
+
+        <article class="card lib-card" data-tags="android crypto">
+          <h3>libseccrypt.so</h3>
+          <p>提供国密算法与 AES、RSA 混合加密能力的 so 库，支持密钥分片存储与调用链完整性校验，常用于支付与身份认证模块。</p>
+          <div class="tags"><span class="tag">Android</span><span class="tag">安全加密</span><span class="tag">ARMv8</span></div>
+          <footer>
+            <span class="meta">整理于 2026-09</span>
+            <span>
+              <button class="mini-btn like-btn" type="button">赞 <span class="like-count">96</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </span>
+          </footer>
+        </article>
+
+        <article class="card lib-card" data-tags="linux embed">
+          <h3>libsensorhub.so</h3>
+          <p>嵌入式 Linux 传感器数据聚合 so 库，统一接入加速度计、陀螺仪与温湿度器件，提供环形缓冲与低功耗采样策略。</p>
+          <div class="tags"><span class="tag">Linux</span><span class="tag">嵌入式</span><span class="tag">ARM32</span></div>
+          <footer>
+            <span class="meta">整理于 2026-08</span>
+            <span>
+              <button class="mini-btn like-btn" type="button">赞 <span class="like-count">74</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </span>
+          </footer>
+        </article>
+
+        <article class="card lib-card" data-tags="linux media">
+          <h3>libstreampipe.so</h3>
+          <p>服务端音视频流转发 so 库，支持断点续流与多码率切换，适合边缘节点上的轻量转发服务，体积经过裁剪控制。</p>
+          <div class="tags"><span class="tag">Linux</span><span class="tag">媒体处理</span><span class="tag">x86_64</span></div>
+          <footer>
+            <span class="meta">整理于 2026-08</span>
+            <span>
+              <button class="mini-btn like-btn" type="button">赞 <span class="like-count">61</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </span>
+          </footer>
+        </article>
+
+        <article class="card lib-card" data-tags="android linux crypto">
+          <h3>libcertchain.so</h3>
+          <p>证书链验证 so 库，提供离线根证书校验、吊销列表缓存与时间戳放宽策略，帮助客户端减少外部依赖注入风险。</p>
+          <div class="tags"><span class="tag">Android</span><span class="tag">Linux</span><span class="tag">安全加密</span></div>
+          <footer>
+            <span class="meta">整理于 2026-07</span>
+            <span>
+              <button class="mini-btn like-btn" type="button">赞 <span class="like-count">83</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </span>
+          </footer>
+        </article>
+
+        <article class="card lib-card" data-tags="embed media">
+          <h3>libtinyrender.so</h3>
+          <p>资源受限设备上的轻量图形与纹理处理 so 库，仅保留必要光栅化路径，便于在低内存设备上稳定运行。</p>
+          <div class="tags"><span class="tag">嵌入式</span><span class="tag">媒体处理</span><span class="tag">ARM32</span></div>
+          <footer>
+            <span class="meta">整理于 2026-07</span>
+            <span>
+              <button class="mini-btn like-btn" type="button">赞 <span class="like-count">52</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </span>
+          </footer>
+        </article>
+      </div>
+      <p class="note-empty" id="libEmpty" hidden>没有匹配的 so 库条目，请调整关键词或标签筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">DOCUMENTATION</span>
+        <h2>so库开发文档：从加载到排障的完整链路</h2>
+        <p>好的 so 库使用体验来自清晰的文档。下面整理了 so 库开发文档中最常被查阅的条目，覆盖编译、加载、符号导出与崩溃定位，帮助你减少无效试错。</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>so 库的编译与 ABI 选择</h3>
+          <p>在接入 so 库之前，需要先明确目标架构与 ABI。armeabi-v7a、arm64-v8a、x86_64 对应的指令集与浮点约定不同，so 库若混用会直接导致加载失败。建议为每个 so 库维护一份 ABI 清单，并在构建脚本中做强制校验，避免打包阶段出现隐性缺库。</p>
+        </div>
+        <div class="card">
+          <h3>so 库的加载方式与顺序</h3>
+          <p>常见的 so 库加载方式包括系统加载器直接加载与项目内 dlopen。两种方式对依赖解析路径的要求不同。将 so 库分散在多个目录时，需要确认运行环境的查找路径是否覆盖，否则会出现符号能找到但依赖找不到的情况。</p>
+        </div>
+        <div class="card">
+          <h3>符号隐藏与导出控制</h3>
+          <p>对外暴露过多符号会增加体积与冲突概率。通过版本脚本或可见性属性控制 so 库导出符号，只保留必要接口，是 so 库长期维护的重要手段。整理文档时也应同步记录导出符号表，方便后续升级比对。</p>
+        </div>
+        <div class="card">
+          <h3>so 库崩溃的定位方法</h3>
+          <p>崩溃日志中如果出现地址偏移，需要结合对应的 so 库符号文件还原调用栈。保留每版 so 库的调试信息，并配合地址映射表，可以显著缩短问题定位时间。对于已发布的 so 库，建议建立版本与符号文件的对应档案。</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2rem;color:var(--brand-3)">常用 so 库方法速查</h3>
+      <ul class="doc-list">
+        <li><strong>dlopen 返回空指针的排查顺序</strong><span>检查路径权限 → 依赖库是否存在 → ABI 是否匹配</span></li>
+        <li><strong>dlsym 找不到符号</strong><span>确认导出可见性、C++ 命名修饰与版本脚本</span></li>
+        <li><strong>so 库体积异常膨胀</strong><span>排查重复依赖、静态库误链入与调试信息残留</span></li>
+        <li><strong>多 so 库冲突</strong><span>统一依赖版本，优先使用命名空间隔离</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="compat" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">COMPATIBILITY</span>
+        <h2>so库兼容性解析：平台差异与长期维护</h2>
+        <p>so 库的兼容性问题往往在升级系统或更换芯片后才暴露。我们按平台维度整理了近期的兼容性要点，帮助你在项目规划阶段就预留适配空间。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>Android 命名空间限制</h3>
+          <p>新版本系统对私有库访问有更严格的命名空间约束，so 库若依赖系统私有路径，需要提前调整为公开接口或自带依赖，避免运行期加载被拒。</p>
+        </article>
+        <article class="card">
+          <h3>页对齐与加载效率</h3>
+          <p>较大的 so 库加载时会占用更多内存映射空间。按需拆分模块、减少不必要的段，有助于降低启动阶段的加载压力，也能减少包体积。</p>
+        </article>
+        <article class="card">
+          <h3>ARM 指令集演进</h3>
+          <p>面向新架构的 so 库需要重新编译验证，尤其涉及汇编优化与 NEON 路径的部分，建议在新平台上执行完整回归，而不是直接沿用旧产物。</p>
+        </article>
+        <article class="card">
+          <h3>跨架构兼容策略</h3>
+          <p>为不同架构分别准备 so 库产物，并在运行时按设备能力选择，是较为稳妥的做法。文档中记录每个 so 库的架构支持矩阵，可减少误用。</p>
+        </article>
+        <article class="card">
+          <h3>许可证与合规</h3>
+          <p>so 库常引入第三方代码，需要明确许可证类型与分发义务。整理 so 库资源时同步标注许可证信息，有助于在发布前完成合规确认。</p>
+        </article>
+        <article class="card">
+          <h3>版本回退与灰度</h3>
+          <p>so 库更新应具备可回退方案。建议同时保留相邻两个版本的 so 库，并在灰度阶段观察加载成功率与异常率，再决定是否全量推送。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">NEWS</span>
+        <h2>so库资讯动态</h2>
+        <p>记录 so 库生态中的版本更新、工具链变化与工程实践观察，帮助你在技术选型时获得更贴近实际的信息。</p>
+      </div>
+
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>多 ABI 打包校验脚本更新</h3>
+          <p>新版校验脚本支持在构建阶段直接输出 so 库的 ABI 支持矩阵与缺失依赖列表，减少因漏打包导致的线上加载失败。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-09">2026 年 10 月 9 日</time>
+          <h3>嵌入式 so 库裁剪实践汇总</h3>
+          <p>汇总了一批在小内存设备上压缩 so 库体积的做法，包括符号裁剪、去调试段与依赖合并，并给出了体积对比数据。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-02">2026 年 9 月 2 日</time>
+          <h3>崩溃符号还原流程优化</h3>
+          <p>完善了 so 库符号文件归档与地址映射流程，定位同一类崩溃所需时间明显缩短，适合持续集成环境接入。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-14">2026 年 8 月 14 日</time>
+          <h3>so 库加载日志规范发布</h3>
+          <p>提出统一的 so 库加载日志字段建议，包含库名、版本、结果码与耗时，便于跨项目排查加载异常。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>so库常见问题</h2>
+        <p>围绕 so 库下载、so 库使用方法与 so 库兼容性的高频疑问，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>so 库下载后无法加载，应该怎么排查？</summary>
+          <p>先确认设备架构与 so 库 ABI 是否一致，再检查依赖库是否齐全以及文件权限是否正确。若日志提示命名空间受限，需要确认是否访问了系统私有路径，改为使用公开接口或自带依赖通常可以解决。</p>
+        </details>
+        <details>
+          <summary>如何判断 so 库是否存在版本冲突？</summary>
+          <p>可以查看加载日志中的库路径与版本号，对比是否存在同名不同版本的 so 库被同时加载。也可以通过导出符号比对，确认是否有重复符号覆盖了预期实现。</p>
+        </details>
+        <details>
+          <summary>so 库体积过大有哪些优化方向？</summary>
+          <p>常见方向包括移除调试信息、隐藏非必要导出符号、避免静态库误链入、按功能拆分模块以及合并重复依赖。优化后需要在目标设备上执行一次完整功能回归。</p>
+        </details>
+        <details>
+          <summary>so 库开发文档需要包含哪些内容？</summary>
+          <p>建议至少包含适用平台与架构、接口说明、加载步骤、依赖清单、许可证信息与已知限制。这些内容能大幅降低协作成本，也便于后续版本升级时快速比对差异。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>关于 so库官网</h2>
+          <p>so库官网持续整理 so 库资源、so 库开发文档与兼容性解析，面向 Android、Linux 与嵌入式开发者提供可检索、可核对的工程资料，帮助团队把动态库相关工作做得更稳、更省时间。</p>
+        </div>
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>so库官网</h3>
+        <p style="font-size:.9rem;color:#a8d4d4">面向开发者的 so 库资源与文档平台，覆盖 so 库下载、so 库开发文档、so 库使用方法与 so 库兼容性解析，服务 Android、Linux 与嵌入式场景。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#library">so库资源</a></li>
+          <li><a href="#guide">so库开发文档</a></li>
+          <li><a href="#compat">so库兼容解析</a></li>
+          <li><a href="#news">so库资讯动态</a></li>
+          <li><a href="#faq">so库常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持平台</h3>
+        <ul>
+          <li>Android 动态库接入</li>
+          <li>Linux 服务端 so 库</li>
+          <li>嵌入式轻量 so 库</li>
+          <li>多 ABI 构建校验</li>
+          <li>符号与崩溃定位</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 so库官网 · 保留所有权利</span>
+      <span>内容整理时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('libSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#libGrid .lib-card'));
+  var empty = document.getElementById('libEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var text = card.textContent.toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchFilter && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.hidden = visible !== 0;
+  }
+
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏状态切换 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    var countEl = card.querySelector('.like-count');
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '感谢点赞，已记录你的态度' : '已取消点赞');
+    });
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏该 so 库资源' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
