@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>闪电电影免费在线观看_闪电电影在线播放_闪电电影高清资源</title>
+<meta name="description" content="闪电电影官方站点，提供闪电电影免费在线观看与高清正版播放入口，涵盖片库分类、更新日历与观影指南，支持手机电脑自适应访问。">
+<meta name="keywords" content="闪电电影免费在线观看,闪电电影在线播放,闪电电影高清资源">
+<meta name="author" content="闪电电影">
+<meta name="theme-color" content="#1b3a8c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"闪电电影",
+  "alternateName":"闪电电影免费在线观看",
+  "url":"https://www.shangdian-movie.example/",
+  "description":"闪电电影提供闪电电影免费在线观看、高清在线播放与片库分类检索服务，覆盖电影、剧集、纪录片与动画等类型。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.shangdian-movie.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"闪电电影",
+  "url":"https://www.shangdian-movie.example/",
+  "logo":"https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=200&q=60",
+  "email":"hello@shangdian-movie.example",
+  "foundingDate":"2019-05-18",
+  "areaServed":"中国",
+  "slogan":"快一点，看到好电影"
+}
+</script>
+<style>
+  :root{
+    --brand:#1b3a8c;
+    --brand-2:#3c6ee0;
+    --brand-3:#8fb4ff;
+    --accent:#f5a524;
+    --accent-soft:#fff4dd;
+    --ink:#141a26;
+    --ink-2:#3a4560;
+    --muted:#6b7690;
+    --bg:#f4f6fc;
+    --card:#ffffff;
+    --line:#e1e7f5;
+    --ok:#1f9d63;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(27,58,140,.10);
+    --shadow-hover:0 16px 40px rgba(27,58,140,.18);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{color:var(--brand-2);}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:2px;
+    border-radius:6px;
+  }
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+  .skip:focus{left:.5rem;top:.5rem;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:.5px;}
+  .logo-mark{
+    width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 60%,var(--accent) 130%);
+    display:grid;place-items:center;color:#fff;font-size:1.15rem;
+    box-shadow:0 6px 16px rgba(27,58,140,.28);
+  }
+  .logo small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:2px;}
+  nav.mainnav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;align-items:center;}
+  nav.mainnav a{
+    display:block;padding:.5rem .78rem;border-radius:10px;
+    color:var(--ink-2);font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+  }
+  nav.mainnav a:hover,nav.mainnav a:focus-visible{background:#eaf0ff;color:var(--brand);}
+  nav.mainnav a.active{background:var(--brand);color:#fff;}
+  .nav-actions{display:flex;align-items:center;gap:.5rem;}
+  .btn{
+    font:inherit;font-weight:700;cursor:pointer;border:1px solid transparent;
+    padding:.55rem 1rem;border-radius:11px;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+    display:inline-flex;align-items:center;gap:.4rem;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(27,58,140,.26);}
+  .btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-1px);box-shadow:0 10px 22px rgba(60,110,224,.34);}
+  .btn-ghost{background:#fff;color:var(--brand);border-color:#c9d8ff;}
+  .btn-ghost:hover{background:#eaf0ff;}
+  .btn-accent{background:var(--accent);color:#3a2600;}
+  .btn-accent:hover{background:#ffb733;color:#3a2600;}
+  .navtoggle{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+  }
+  .navtoggle span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s;}
+  .navtoggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .navtoggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .navtoggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 88% -10%,rgba(245,165,36,.28),transparent 60%),
+      radial-gradient(760px 420px at 8% 110%,rgba(143,180,255,.42),transparent 60%),
+      linear-gradient(150deg,#eef3ff 0%,#f7f9ff 55%,#fdf6e8 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+    padding:3.4rem 0 3rem;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:#fff;border:1px solid #d5e1ff;color:var(--brand);
+    font-size:.8rem;font-weight:700;letter-spacing:.5px;padding:.34rem .8rem;border-radius:999px;
+    box-shadow:0 4px 14px rgba(27,58,140,.08);
+  }
+  .eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--ok);display:inline-block;}
+  h1{font-size:clamp(1.85rem,4.4vw,2.85rem);line-height:1.28;margin:1rem 0 .9rem;letter-spacing:-.5px;}
+  h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 64%,rgba(245,165,36,.5) 64%);padding:0 .1em;}
+  .hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:34em;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem;}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+  .hero-stats div span{font-size:.82rem;color:var(--muted);}
+  .hero-visual{position:relative;}
+  .hero-visual .frame{
+    border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(27,58,140,.26);
+    border:6px solid #fff;transform:rotate(-1.2deg);transition:transform .5s;
+  }
+  .hero-visual .frame:hover{transform:rotate(0deg) translateY(-4px);}
+  .hero-visual .badge{
+    position:absolute;bottom:-14px;left:-12px;background:#fff;border-radius:14px;
+    padding:.65rem .9rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--brand);
+    display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);
+  }
+  .badge .pulse{width:9px;height:9px;border-radius:50%;background:#e2463f;box-shadow:0 0 0 4px rgba(226,70,63,.18);}
+
+  /* Sections */
+  section{padding:3.2rem 0;}
+  section .sec-head{margin-bottom:1.6rem;max-width:52rem;}
+  h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.2rem 0 .5rem;line-height:1.3;letter-spacing:-.3px;}
+  .sec-head p{color:var(--muted);margin:.3rem 0 0;}
+  .kicker{font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);text-transform:uppercase;}
+  h3{font-size:1.06rem;margin:.9rem 0 .4rem;}
+  .paper{background:var(--card);}
+
+  /* Filter bar */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+  }
+  .searchbox{display:flex;align-items:center;gap:.5rem;flex:1 1 240px;min-width:200px;}
+  .searchbox input{
+    width:100%;font:inherit;padding:.6rem .85rem;border-radius:11px;
+    border:1px solid #cdd9f3;background:#f8faff;color:var(--ink);
+  }
+  .searchbox input::placeholder{color:#98a3bd;}
+  .chips{display:flex;flex-wrap:wrap;gap:.42rem;}
+  .chip{
+    font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;
+    background:#f0f4ff;color:var(--brand);border:1px solid #d3e0ff;
+    padding:.4rem .85rem;border-radius:999px;transition:.2s;
+  }
+  .chip:hover{background:#e2ebff;}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+  /* Grid cards */
+  .grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c3d4ff;}
+  .card .thumb{position:relative;aspect-ratio:16/10;background:#e8eefb;overflow:hidden;}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+  .card:hover .thumb img{transform:scale(1.05);}
+  .tagline{
+    position:absolute;top:.6rem;left:.6rem;background:rgba(20,26,38,.78);color:#fff;
+    font-size:.72rem;font-weight:700;padding:.18rem .55rem;border-radius:999px;letter-spacing:.4px;
+  }
+  .score{
+    position:absolute;bottom:.6rem;right:.6rem;background:var(--accent);color:#3a2600;
+    font-size:.78rem;font-weight:800;padding:.16rem .5rem;border-radius:8px;
+  }
+  .card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1;}
+  .card-body h3{margin:0;font-size:1rem;}
+  .card-body p{margin:0;font-size:.86rem;color:var(--muted);line-height:1.65;}
+  .card-foot{
+    display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+    padding:.6rem 1rem .9rem;border-top:1px dashed var(--line);margin-top:auto;
+  }
+  .like{
+    font:inherit;font-size:.84rem;font-weight:700;cursor:pointer;
+    background:#fff;border:1px solid #d6e0f8;color:var(--brand-2);
+    padding:.32rem .7rem;border-radius:999px;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+  }
+  .like:hover{background:#eff4ff;}
+  .like[aria-pressed="true"]{background:#ffe9ea;border-color:#ffc2c6;color:#c92a33;}
+  .fav{
+    font:inherit;font-size:.84rem;font-weight:700;cursor:pointer;background:transparent;border:none;
+    color:var(--muted);padding:.3rem .4rem;border-radius:8px;transition:.2s;
+  }
+  .fav:hover{color:var(--accent);background:#fff7e6;}
+  .fav[aria-pressed="true"]{color:#c98a00;}
+  .empty{
+    grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+    background:#fff;border:1px dashed #c6d4f2;border-radius:var(--radius);
+  }
+
+  /* Feature / info cards */
+  .cols-3{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+  .panel{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.35rem;box-shadow:0 4px 16px rgba(27,58,140,.06);
+  }
+  .panel .num{
+    width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    background:#eaf0ff;color:var(--brand);font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+  }
+  .panel p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-2);}
+  .panel ul{margin:.5rem 0 0;padding-left:1.1rem;font-size:.9rem;color:var(--ink-2);}
+  .panel li{margin:.25rem 0;}
+
+  /* Two column article */
+  .split{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start;}
+  .prose p{margin:.7rem 0;color:var(--ink-2);}
+  .prose h3{margin-top:1.4rem;}
+  .figure{
+    border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    background:#fff;box-shadow:var(--shadow);
+  }
+  .figure figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);}
+
+  /* Timeline */
+  .timeline{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+  .timeline li{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+    border-radius:12px;padding:.85rem 1rem;display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .timeline li:hover{border-color:#b9cdff;box-shadow:var(--shadow);}
+  .timeline .date{font-weight:800;color:var(--brand);font-size:.85rem;white-space:nowrap;padding-top:.1rem;}
+  .timeline h3{margin:0 0 .15rem;font-size.95rem;font-size:.96rem;}
+  .timeline p{margin:0;font-size:.88rem;color:var(--muted);}
+
+  /* Steps */
+  .steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:s;}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;overflow:hidden;}
+  .step::before{
+    counter-increment:s;content:counter(s);
+    position:absolute;right:.7rem;top:.2rem;font-size:2.6rem;font-weight:900;
+    color:#eaf0ff;line-height:1;
+  }
+  .step h3{margin-top:0;position:relative;}
+  .step p{margin:.2rem 0 0;font-size:.9rem;color:var(--ink-2);position:relative;}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;}
+  details.item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  details.item[open]{border-color:#c0d2ff;box-shadow:var(--shadow);}
+  details.item summary{
+    cursor:pointer;list-style:none;padding:.95rem 1.1rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  details.item summary::-webkit-details-marker{display:none;}
+  details.item summary::after{
+    content:"+";font-size:1.25rem;font-weight:700;color:var(--brand);flex:0 0 auto;transition:transform .2s;
+  }
+  details.item[open] summary::after{transform:rotate(45deg);}
+  details.item .answer{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem;border-top:1px dashed var(--line);padding-top:.7rem;}
+
+  /* CTA banner */
+  .cta-band{
+    background:linear-gradient(135deg,#1b3a8c 0%,#2b57c9 55%,#3c6ee0 100%);
+    color:#fff;border-radius:22px;padding:2.4rem 1.6rem;text-align:center;
+    box-shadow:0 20px 50px rgba(27,58,140,.28);position:relative;overflow:hidden;
+  }
+  .cta-band::after{
+    content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+    background:radial-gradient(circle,rgba(245,165,36,.55),transparent 70%);right:-90px;top:-120px;
+  }
+  .cta-band h2{color:#fff;position:relative;}
+  .cta-band p{color:#dfe8ff;max-width:44em;margin:.5rem auto 1.4rem;position:relative;font-size:.96rem;}
+  .cta-band .btn-accent{position:relative;}
+
+  /* Footer */
+  footer.site{background:#101a33;color:#c6d2ef;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+  .foot-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr;}
+  footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+  footer a{color:#c6d2ef;font-size:.9rem;}
+  footer a:hover{color:#fff;}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;}
+  footer p{font-size:.88rem;color:#9fb0d6;margin:.5rem 0 0;}
+  .foot-bottom{
+    margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8b9dc4;
+  }
+
+  /* Floating */
+  #toTop{
+    position:fixed;right:1rem;bottom:1.1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 10px 24px rgba(27,58,140,.34);opacity:0;pointer-events:none;transition:.28s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+  #toTop:hover{background:var(--brand-2);}
+  #toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:#141a26;color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.88rem;font-weight:600;
+    box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.28s;z-index:80;max-width:88vw;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* Modal */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(16,26,51,.6);display:none;place-items:center;z-index:90;padding:1rem;
+  }
+  .modal-mask.open{display:grid;}
+  .modal{
+    background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem 1.6rem;
+    box-shadow:0 30px 70px rgba(0,0,0,.35);animation:pop .22s ease-out;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+  .modal h3{margin-top:0;font-size:1.15rem;}
+  .modal p{font-size:.92rem;color:var(--ink-2);}
+  .modal .modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem;}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0 2.4rem;}
+    .split{grid-template-columns:1fr;gap:1.6rem;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .hero-visual .frame{transform:none;}
+  }
+  @media (max-width:768px){
+    .navtoggle{display:inline-flex;}
+    nav.mainnav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 30px rgba(27,58,140,.12);
+      display:none;padding:.7rem 1rem 1rem;
+    }
+    nav.mainnav.open{display:block;animation:pop .2s ease-out;}
+    nav.mainnav ul{flex-direction:column;align-items:stretch;gap:.25rem;}
+    nav.mainnav a{padding:.7rem .8rem;font-size:1rem;}
+    .nav-actions .btn-primary{display:none;}
+    section{padding:2.3rem 0;}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.9rem;}
+    .card-body h3{font-size:.94rem;}
+    .card-body p{font-size:.82rem;}
+    .toolbar{padding:.75rem;}
+    .hero-stats{gap:1.1rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .timeline li{grid-template-columns:1fr;gap:.3rem;}
+  }
+  @media (max-width:420px){
+    .grid{grid-template-columns:1fr;}
+    h1{font-size:1.7rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap">
+    <div class="navbar">
+      <a class="logo" href="#top" aria-label="闪电电影首页">
+        <span class="logo-mark" aria-hidden="true">⚡</span>
+        <span>闪电电影<small>SHANDIAN MOVIE</small></span>
+      </a>
+      <nav class="mainnav" id="mainnav" aria-label="主导航">
+        <ul>
+          <li><a href="#top" class="active">首页</a></li>
+          <li><a href="#library">片库</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#calendar">更新日历</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-ghost" id="shareBtn" type="button">复制链接</button>
+        <a class="btn btn-primary" href="#library">进入片库</a>
+        <button class="navtoggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="展开或收起导航菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-inner">
+        <div>
+          <p class="eyebrow"><i aria-hidden="true"></i>片库每日更新 · 高清流畅播放</p>
+          <h1 id="hero-title">闪电电影<em>免费在线观看</em>，一站打开好片世界</h1>
+          <p class="lead">闪电电影面向华语观众整理电影、剧集、纪录片与动画四类内容，用清晰的分类、稳定的播放与干净的页面，让每一次搜索都直通想看的影片。打开就能看，无需反复跳转，手机与电脑同步适配。</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#library">浏览闪电电影片库</a>
+            <a class="btn btn-ghost" href="#guide">查看在线播放指南</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>8,600+</strong><span>在线影片条目</span></div>
+            <div><strong>120+</strong><span>每周新增更新</span></div>
+            <div><strong>4.8</strong><span>用户综合评分</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="frame">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="闪电电影在线播放页面展示的电影院银幕与观众席画面" loading="eager" width="900" height="560">
+          </div>
+          <div class="badge"><span class="pulse" aria-hidden="true"></span>正在播放：闪电电影高清资源合集</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" class="paper" aria-labelledby="lib-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Library</p>
+        <h2 id="lib-title">闪电电影片库：按类型快速找到想看的影片</h2>
+        <p>输入片名或关键词即可实时筛选，也可以点击标签在电影、剧集、纪录片与动画之间切换。所有条目均标注清晰度、年代与评分，方便在闪电电影免费在线观看时快速决策。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="searchbox">
+          <label for="search" class="kicker" style="letter-spacing:1px">搜索</label>
+          <input id="search" type="search" placeholder="输入片名，例如：星海回声、长夜巡行…" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="类型筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="电影" aria-pressed="false">电影</button>
+          <button class="chip" type="button" data-filter="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" type="button" data-filter="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" type="button" data-filter="动画" aria-pressed="false">动画</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-type="电影" data-name="星海回声 科幻电影 高清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=600&q=60" alt="电影星海回声中的夜空与飞行器画面" loading="lazy" width="600" height="375">
+            <span class="tagline">电影</span><span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>星海回声</h3>
+            <p>一支远航编队在三万光年外收到异常信号，科幻迷口碑之作，适合在闪电电影在线播放时搭配大屏观看。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-base="1284">♥ <span class="n">1284</span></button>
+            <button class="fav" type="button" aria-pressed="false" aria-label="收藏星海回声">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-name="长夜巡行 悬疑 犯罪">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=60" alt="悬疑电影长夜巡行中雨夜城市街道的灯光场景" loading="lazy" width="600" height="375">
+            <span class="tagline">电影</span><span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜巡行</h3>
+            <p>一条被雨水压低的旧街，一桩跨越十年的旧案。节奏克制的悬疑片，适合夜间观看。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-base="962">♥ <span class="n">962</span></button>
+            <button class="fav" type="button" aria-pressed="false" aria-label="收藏长夜巡行">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-name="雾港档案 剧集 都市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=60" alt="剧集雾港档案中的港口集装箱与雾天景象" loading="lazy" width="600" height="375">
+            <span class="tagline">剧集</span><span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港档案</h3>
+            <p>12 集都市悬疑剧集，以港口档案室为线索展开，每周三更新，支持连续观看。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-base="1520">♥ <span class="n">1520</span></button>
+            <button class="fav" type="button" aria-pressed="false" aria-label="收藏雾港档案">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-name="小城三季 剧集 生活">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=60" alt="生活剧集小城三季中的老城区街巷与骑车人" loading="lazy" width="600" height="375">
+            <span class="tagline">剧集</span><span class="score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>小城三季</h3>
+            <p>以春、夏、秋三段生活切片串起小城群像，笑点密集，适合全家一起在闪电电影免费在线观看。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-base="734">♥ <span class="n">734</span></button>
+            <button class="fav" type="button" aria-pressed="false" aria-label="收藏小城三季">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-name="山河匠心 纪录片 人文">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=600&q=60" alt="人文纪录片山河匠心拍摄的传统手工艺人工作台" loading="lazy" width="600" height="375">
+            <span class="tagline">纪录片</span><span class="score">9.4</span>
+          </div>
+          <div class="card-body">
+            <h3>山河匠心</h3>
+            <p>四集手艺人纪实，镜头跟拍木作、织造、锻造与制陶，画面质感出色，音轨清晰。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-base="1108">♥ <span class="n">1108</span></button>
+            <button class="fav" type="button" aria-pressed="false" aria-label="收藏山河匠心">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-name="深蓝笔记 纪录片 自然">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=60" alt="自然纪录片深蓝笔记中的海洋生物与水下光线" loading="lazy" width="600" height="375">
+            <span class="tagline">纪录片</span><span class="score">9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>深蓝笔记</h3>
+            <p>跟随科考船记录深海生物迁徙，全景声音轨，建议佩戴耳机体验闪电电影高清资源。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-base="886">♥ <span class="n">886</span></button>
+            <button class="fav" type="button" aria-pressed="false" aria-label="收藏深蓝笔记">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-name="纸鸢少年 动画 成长">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=60" alt="动画纸鸢少年中少年放飞纸鸢的田野画面" loading="lazy" width="600" height="375">
+            <span class="tagline">动画</span><span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>纸鸢少年</h3>
+            <p>手绘风格动画长片，讲述少年用一只纸鸢换回一段旧记忆，色彩温暖，适合亲子共赏。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-base="1406">♥ <span class="n">1406</span></button>
+            <button class="fav" type="button" aria-pressed="false" aria-label="收藏纸鸢少年">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-name="机械小熊 动画 冒险">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=60" alt="动画机械小熊中小熊与齿轮装置的画面" loading="lazy" width="600" height="375">
+            <span class="tagline">动画</span><span class="score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>机械小熊</h3>
+            <p>一只发条小熊穿越废弃钟楼寻找主人的冒险故事，节奏轻快，在线播放画面稳定。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like" type="button" aria-pressed="false" data-base="655">♥ <span class="n">655</span></button>
+            <button class="fav" type="button" aria-pressed="false" aria-label="收藏机械小熊">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有找到匹配的影片，试试更换关键词或切换到「全部」类型。</div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Guide</p>
+        <h2 id="guide-title">闪电电影在线播放指南：三步完成观看准备</h2>
+        <p>为了让闪电电影免费在线观看的过程更顺滑，我们在播放前做了清晰度自适应、缓冲预载与码率切换三套处理。下面这几步，能帮你在不同设备上获得更好的体验。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>选片</h3>
+          <p>在片库用关键词搜索，或按电影、剧集、纪录片、动画筛选。每张卡片都会显示清晰度与评分，点击即可进入详情。</p>
+        </div>
+        <div class="step">
+          <h3>调清晰度</h3>
+          <p>播放器默认根据当前带宽自动选择清晰度。网络稳定时建议切到高清，弱网环境下切回标清能明显减少等待。</p>
+        </div>
+        <div class="step">
+          <h3>收藏待看</h3>
+          <p>点击卡片右下角「收藏」，影片会进入个人待看清单；点赞会记住你的偏好，后续推荐更贴近口味。</p>
+        </div>
+        <div class="step">
+          <h3>多端续看</h3>
+          <p>手机看到一半切到电脑，进度会自动同步。浏览器开启硬件加速，能让高码率画面更省电。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2rem">
+        <div class="prose">
+          <h3>关于闪电电影的内容组织方式</h3>
+          <p>闪电电影把片库拆成四层：类型、题材、年代与清晰度。这样做的目的很直接——当你在搜索框输入片名之外的关键词，比如「悬疑」「自然」「动画长片」，也能得到一组排列合理的候选，而不是一堆无关条目。片库中的每一个条目都带有更新日期和简介，方便你判断是否值得花一个晚上。</p>
+          <p>播放页只保留必要信息：影片简介、播放进度、相关推荐与收藏入口。我们不希望观众在看片之前先被各种弹窗打断。对于长篇剧集，我们提供连续的集数列表与自动下一集设置；对于纪录片和动画，我们标注了画面比例与音轨信息，方便在投放设备和耳机之间做选择。</p>
+          <h3>为什么闪电电影的加载更快</h3>
+          <p>页面只加载首屏需要的内容，图片按需加载并设置宽高等比例属性，避免排版跳动。播放器开始前会先拉取一段预载缓冲，再根据实测带宽稳定到合适的码率。对于移动网络，我们默认降低首帧前的预载量，减少等待感。这一整套策略的目标只有一个：让闪电电影在线播放的等待时间尽可能短。</p>
+          <h3>清晰度与设备匹配建议</h3>
+          <p>手机屏幕尺寸有限，标清到高清之间的差距肉眼不易分辨，因此移动端默认档位较低反而更省流量；平板与笔记本建议开启高清；客厅大屏则推荐在有线或 5GHz 网络下选择最高档。若出现画面卡顿，先降低清晰度，再检查是否有多设备占用带宽。</p>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=700&q=65" alt="用户在家中客厅使用大屏设备观看闪电电影高清资源" loading="lazy" width="700" height="470">
+          <figcaption>客厅大屏搭配稳定网络，是观看闪电电影高清资源效果更好的方式。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="calendar" class="paper" aria-labelledby="cal-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Calendar</p>
+        <h2 id="cal-title">更新日历：本周片库新增与上线安排</h2>
+        <p>片库按周更新，热门剧集固定档期，电影与纪录片按批次上线。以下为近期安排，实际时间以页面标注为准。</p>
+      </div>
+
+      <ul class="timeline">
+        <li>
+          <span class="date">12月3日</span>
+          <div>
+            <h3>《长夜巡行》加更一集，悬疑专辑同步上线</h3>
+            <p>本次更新补充了导演解说音轨，并上线「雨夜与旧案」专题，把同类悬疑作品整理在同一页，方便连续观看。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date">12月5日</span>
+          <div>
+            <h3>纪录片《深蓝笔记》第二集上线</h3>
+            <p>延续深海科考主线，新增声场讲解字幕。纪录片分区同时调整了排序逻辑，自然类内容优先展示。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date">12月6日</span>
+          <div>
+            <h3>动画专区更新：手绘单元新增三部短片</h3>
+            <p>三部短片均为 15 分钟以内时长，适合零碎时间观看，页面已标注时长标签与年龄分级提示。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date">12月8日</span>
+          <div>
+            <h3>《星海回声》限时高清档位开放</h3>
+            <p>科幻专辑中该片将开放最高一档画质，同时补充了制作特辑与概念设定图集，可在详情页切换查看。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date">12月10日</span>
+          <div>
+            <h3>剧集《雾港档案》完整季上线</h3>
+            <p>12 集全季可一次看完，播放器支持自动连播与片尾跳过。相关推荐位将同步更新同系列作品。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">About</p>
+        <h2 id="about-title">关于闪电电影：把查找的时间还给观看</h2>
+        <p>闪电电影成立于 2019 年，团队规模不大，方向却很明确——做一套干净、可查、可直接播放的影视内容组织方式。</p>
+      </div>
+
+      <div class="cols-3">
+        <div class="panel">
+          <div class="num">01</div>
+          <h3>内容主张</h3>
+          <p>只做结构化整理，不做冗长铺垫。片库中的每个条目都提供简介、年代、类型与清晰度，让你在十秒内决定是否点击播放。</p>
+        </div>
+        <div class="panel">
+          <div class="num">02</div>
+          <h3>技术主张</h3>
+          <p>页面优先保证首屏速度，图片异步加载、播放器自适应码率、弱网自动降档。我们相信流畅本身就是一种好设计。</p>
+        </div>
+        <div class="panel">
+          <div class="num">03</div>
+          <h3>用户体验主张</h3>
+          <p>导航清晰、层级克制、按钮状态明确。点赞与收藏都有即时的视觉反馈，所有操作都在一屏内完成，不用来回跳转。</p>
+        </div>
+        <div class="panel">
+          <div class="num">04</div>
+          <h3>内容更新节奏</h3>
+          <p>每周固定批次更新，热门剧集按档期跟进。更新日历提前公示，让追剧的人可以按自己的时间安排观看计划。</p>
+        </div>
+        <div class="panel">
+          <div class="num">05</div>
+          <h3>无障碍与可读性</h3>
+          <p>关键文字对比度符合可读性要求，焦点状态清晰可见，所有图片都配有具体说明文字，屏幕阅读器也能顺畅浏览。</p>
+        </div>
+        <div class="panel">
+          <div class="num">06</div>
+          <h3>反馈与改进</h3>
+          <p>我们保留用户反馈入口，播放异常、条目信息错误、分类建议都会进入处理队列。你的每一次点击，都会让片库更好一点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="paper" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">常见问题：关于闪电电影免费在线观看</h2>
+        <p>以下问题来自片库访客的高频提问，点击标题即可展开查看完整回答。</p>
+      </div>
+
+      <div class="faq">
+        <details class="item">
+          <summary>在闪电电影看片需要注册账号吗？</summary>
+          <p class="answer">浏览片库与直接播放不需要注册。收藏、点赞与观看进度的云端同步会记录在本机浏览器中；如果你想在多设备之间保持一致，可以后续绑定账号开启同步功能。</p>
+        </details>
+        <details class="item">
+          <summary>为什么同一个片子在手机上清晰度看起来不一样？</summary>
+          <p class="answer">播放器会根据实时带宽自动选择码率。移动网络波动较大，切到标清能显著减少缓冲；在 Wi‑Fi 或 5GHz 环境下，画面会自动回到高清档位，不需要手动设置。</p>
+        </details>
+        <details class="item">
+          <summary>剧集更新是每周固定的吗？</summary>
+          <p class="answer">热门剧集按固定档期更新，通常在页面顶部与更新日历中标明时间。电影与纪录片更多采用批次上线的方式，一次上架若干条目并集中整理到对应专辑中。</p>
+        </details>
+        <details class="item">
+          <summary>收藏的影片会保存多久？</summary>
+          <p class="answer">收藏记录保存在本地浏览器，除非你主动清理浏览器数据。我们不会因为条目下架而删除你的收藏标记，你仍可以在收藏列表中看到它，并等待后续重新上架。</p>
+        </details>
+        <details class="item">
+          <summary>遇到播放卡顿或画面异常怎么办？</summary>
+          <p class="answer">先尝试降低清晰度，再刷新页面；如果仍无改善，检查是否有多台设备占用同一网络。若问题集中在某一条目，可通过页面底部的反馈入口告诉我们，我们会在核对后尽快处理。</p>
+        </details>
+        <details class="item">
+          <summary>片库里的评分和标签是真实数据吗？</summary>
+          <p class="answer">评分来自站点内观众的打分与内容编辑的综合校准，标签则由编辑依据题材与画面风格归类。我们尽量让分类贴合实际内容，欢迎通过反馈渠道提出修正建议。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-title">现在就打开片库，开始你的闪电电影之夜</h2>
+        <p>无论你想找一部安静的纪录片，还是一整季可以连看的剧集，闪电电影都准备好了。点击下方按钮，回到片库挑一部今晚要看的影片。</p>
+        <a class="btn btn-accent" href="#library">去片库挑一部</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>闪电电影</h3>
+        <p>闪电电影提供闪电电影免费在线观看与在线播放服务，片库覆盖电影、剧集、纪录片与动画，页面适配手机与电脑。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#library">片库</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#calendar">更新日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#library">电影高清资源</a></li>
+          <li><a href="#library">热播剧集</a></li>
+          <li><a href="#library">人文纪录片</a></li>
+          <li><a href="#library">动画长片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于团队</a></li>
+          <li><a href="#top">内容反馈入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 闪电电影 · 保留所有权利</span>
+      <span>本站内容均经结构化整理，仅供个人观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal">
+    <h3 id="modal-title">内容反馈</h3>
+    <p id="modal-text">感谢你的反馈。我们会核对条目信息与播放状态，并在后续更新中处理。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 顶部锚点高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.mainnav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = navLinks[0];
+    navLinks.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = a;
+    });
+    navLinks.forEach(function(a){ a.classList.toggle('active', a === current); });
+  }, {passive:true});
+
+  /* 搜索 + 标签筛选 */
+  var search = document.getElementById('search');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var title = card.querySelector('h3').textContent.toLowerCase();
+      var okType = (activeFilter === 'all') || (type === activeFilter);
+      var okQuery = !q || name.indexOf(q) > -1 || title.indexOf(q) > -1;
+      var show = okType && okQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+  }
+  search.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var nEl = btn.querySelector('.n');
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      nEl.textContent = on ? base : base + 1;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入待看清单');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给朋友');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('页面链接已复制，可分享给朋友'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    document.getElementById('modal-title').textContent = title;
+    document.getElementById('modal-text').textContent = text;
+    modal.classList.add('open');
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  var feedbackLink = document.querySelector('.foot-grid ul a[href="#top"]');
+  if(feedbackLink){
+    feedbackLink.addEventListener('click', function(){
+      openModal('内容反馈入口', '请描述你发现的条目信息问题或播放异常，我们会核对后在后续更新中处理。感谢你的反馈。');
+    });
+  }
+})();
+</script>
+</body>
+</html>
